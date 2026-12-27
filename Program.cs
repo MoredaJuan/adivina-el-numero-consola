@@ -10,6 +10,11 @@ for(int intentos=7;intentos>0;intentos--)
     {
         Console.WriteLine("ingresaste un valor no valido, intentalo de nuevo");
     }
+    int diferencia=Math.Abs(numero-numeroElegido);
+    if(diferencia<=2 && numero!=numeroElegido)
+    {
+        Console.WriteLine("ya casi lo adivinas");
+    }
     if(numeroElegido==numero)
     {
         Console.WriteLine($"adivinaste, estaba pensando en el {numero}");
